@@ -10,6 +10,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
 * [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2002-2008) - QuakeWorld 4on4 TDM league
 * [The Big 4](https://archive.quake.world/thebig4/) (2025-2026) - QuakeWorld 4on4 TDM league
+* [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) (1999-2000) - QuakeWorld 4on4 TDM league
 * [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
 
 ## Clan Websites
