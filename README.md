@@ -30,8 +30,6 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Fraggers United (FU)](https://archive.quake.world/clans/fraggers-united/) (1998-1999)
 * [Fragomatic](https://archive.quake.world/clans/fragomatic/) (2005)
 * [Galaxy (GLX)](https://archive.quake.world/clans/galaxy/) (1998-1999)
-* [hippushnik](https://archive.quake.world/clans/hippushnik/) (2003)
-* [Hyphen](https://archive.quake.world/clans/hyphen/hyphen.txt) (2005)
 * [Hyvät, Pahat ja Rumat (HPR)](https://archive.quake.world/clans/hpr/) (1997-2001)
 * [Icon of Pain (IoP)](https://archive.quake.world/clans/icon-of-pain/) (1997-1998)
 * [Imperial Bounty Hunterz (iBh)](https://archive.quake.world/clans/imperial-bounty-hunterz/) (1998-2001)
