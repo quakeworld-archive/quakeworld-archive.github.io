@@ -8,7 +8,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) (2000-2005) - Multi-region QuakeWorld 4on4 TDM League
 * [Duelmania](https://archive.quake.world/duelmania/) (2001-2026) - Global QuakeWorld duel league
 * [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
-* [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2002-2008) - QuakeWorld 4on4 TDM league
+* [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2000-2011) - QuakeWorld 4on4 TDM league
 * [The Big 4](https://archive.quake.world/thebig4/) (2025-2026) - QuakeWorld 4on4 TDM league
 * [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) (1999-2000) - QuakeWorld 4on4 TDM league
 * [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
@@ -26,6 +26,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Euthanasia (E)](https://archive.quake.world/clans/euthanasia/) (1998-2003)
 * [FAK'in Idiots (FAK)](https://archive.quake.world/clans/fakin-idiots/) (1998-1999)
 * [Firing Squad (FS)](https://archive.quake.world/clans/firing-squad/) (1998-2001)
+* [Flaming Fist (FF)](https://archive.quake.world/clans/flaming-fist/) (1999-2001)
 * [Followers of the Bananameister (FoB)](https://archive.quake.world/clans/followers-of-the-bananameister/) (1997-1999)
 * [Fraggers United (FU)](https://archive.quake.world/clans/fraggers-united/) (1998-1999)
 * [Fragomatic](https://archive.quake.world/clans/fragomatic/) (2005)
