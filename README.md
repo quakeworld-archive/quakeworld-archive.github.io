@@ -9,6 +9,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Duelmania](https://archive.quake.world/duelmania/) (2001-2026) - Global QuakeWorld duel league
 * [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
 * [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2000-2011) - QuakeWorld 4on4 TDM league
+* [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) (2004) - QuakeWorld 4on4 CTF league
 * [The Big 4](https://archive.quake.world/thebig4/) (2025-2026) - QuakeWorld 4on4 TDM league
 * [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) (1999-2000) - QuakeWorld 4on4 TDM league
 * [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
@@ -20,6 +21,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Asterisk (*)](https://archive.quake.world/clans/asterisk/) (2000-2001)
 * [BOPbI Quake Clan (BOP)](https://archive.quake.world/clans/bopbi/) (1999-2002)
 * [Brothers of Metal (BoM)](https://archive.quake.world/clans/brothers-of-metal/) (1997-1998)
+* [Brutal Deluxe (BD)](https://archive.quake.world/clans/brutal-deluxe/) (1998)
 * [CAPSLOCK (CAPS)](https://archive.quake.world/clans/capslock/)
 * [Clan Malfunction (cMF)](https://archive.quake.world/clans/clan-malfunction/) ([2001-2006](https://archive.quake.world/clans/clan-malfunction/), [1999-2001](https://archive.quake.world/clans/clan-malfunction-old/))
 * [Clan McCloud (CMC)](https://archive.quake.world/clans/clan-mccloud/) (1996-1997)
@@ -74,11 +76,13 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Pain Makers Club (PMC)](https://archive.quake.world/clans/pain-makers-club/) (1998-2001)
 * [Paranoia (para)](https://archive.quake.world/clans/paranoia/) ([2001-2002](https://archive.quake.world/clans/paranoia/), [1998-2000](https://archive.quake.world/clans/paranoia-old/))
 * [Pause 4 Porno (P4P)](https://archive.quake.world/clans/pause-4-porno/) (2001)
+* [Perverted Angels (PtA)](https://archive.quake.world/clans/perverted-angels/) (1997-1999)
 * [PornoHiiret (CP)](https://archive.quake.world/clans/pornohiiret/) (1998-1999)
 * [Protectors of the Old Generation (POG)](https://archive.quake.world/clans/protectors-of-the-old-generation/) (1999-2000)
 * [Qandrane](https://archive.quake.world/clans/qandrane/) (1999-2004)
 * [Quake Clan Phantom (QCP)](https://archive.quake.world/clans/quake-clan-phantom/) (1998)
 * [Quake Klux Clan (QKC)](https://archive.quake.world/clans/quake-klux-clan/) (1998-1999)
+* [Rebellion of Thunder (RoT)](https://archive.quake.world/clans/rebellion-of-thunder/) (1999-2004)
 * [Satanic Slaughter Clan (SSC)](https://archive.quake.world/clans/satanic-slaughter-clan/) (1997-2007)
 * [Schröt Kommando (SK)](https://archive.quake.world/clans/schroet-kommando/) (1997-1999)
 * [Shortys](https://archive.quake.world/clans/shortys/) (1999)
@@ -95,6 +99,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [The Criminals (TEC)](https://archive.quake.world/clans/the-criminals/) (1999-2002)
 * [The Killer Bunnies (TKB)](https://archive.quake.world/clans/the-killer-bunnies/) (1998-2000)
 * [The Lone Wolfs (TLW)](https://archive.quake.world/clans/the-lone-wolfs/) (1999-2000)
+* [The Teddy Bears (TB)](https://archive.quake.world/clans/the-teddy-bears/) (1996-1998)
 * [The Vicious Vikings (VV)](https://archive.quake.world/clans/vicious-vikings/) (1996-1999)
 * [The Viper Squad (tVS)](https://archive.quake.world/clans/the-viper-squad/) (1997-2000)
 * [Tribe of Tjernobyl (ToT)](https://archive.quake.world/clans/tribe-of-tjernobyl/) (2001-2004)
