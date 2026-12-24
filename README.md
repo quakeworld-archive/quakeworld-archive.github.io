@@ -6,6 +6,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 ## Tournaments
 * [Ad Mortem](https://archive.quake.world/admortem/) (2004) - QuakeWorld 4on4 TDM league
 * [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) (2000-2005) - Multi-region QuakeWorld 4on4 TDM League
+* [Czech Quake](https://archive.quake.world/czech-quake/) (2006-2007) - QuakeWorld tournaments by quake.cz
 * [Duelmania](https://archive.quake.world/duelmania/) (2001-2026) - Global QuakeWorld duel league
 * [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
 * [Nations Cup](https://archive.quake.world/nations-cup/) (2003-2009) - QuakeWorld national team tournaments
