@@ -17,6 +17,11 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) (1999-2000) - QuakeWorld 4on4 TDM league
 * [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
 
+## Misc
+* [Fragtown](https://archive.quake.world/fragtown/) - Legendary FFA maps series
+* [Lame-Ever](https://archive.quake.world/lame-ever/) - Quake Comic
+* [qwdrama](https://archive.quake.world/qwdrama/) - QuakeWorld news, interviews, events, tutorials and more (2006-2009)
+
 ## Clan Websites
 * [America Must Die (AMD)](https://archive.quake.world/clans/america-must-die/) (2002-2003)
 * [AntiQuad (AQ)](https://archive.quake.world/clans/antiquad/) (1999-2001)
@@ -111,8 +116,3 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Up Your Backpack (UYB)](https://archive.quake.world/clans/up-your-backpack/) (1996-1997)
 * [Warriors of the Realm (WR)](https://archive.quake.world/clans/warriors-of-the-realm/) (1997-2001)
 * [Zetor (ZR)](https://archive.quake.world/clans/zetor/) (1998-2000)
-
-## Misc
-* [Fragtown](https://archive.quake.world/fragtown/) - Legendary FFA maps series
-* [Lame-Ever](https://archive.quake.world/lame-ever/) - Quake Comic
-* [qwdrama](https://archive.quake.world/qwdrama/) - QuakeWorld news, interviews, events, tutorials and more (2006-2009)
