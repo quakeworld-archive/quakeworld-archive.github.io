@@ -80,6 +80,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [PornoHiiret (CP)](https://archive.quake.world/clans/pornohiiret/) (1998-1999)
 * [Protectors of the Old Generation (POG)](https://archive.quake.world/clans/protectors-of-the-old-generation/) (1999-2000)
 * [Qandrane](https://archive.quake.world/clans/qandrane/) (1999-2004)
+* [Quadaver (QUAD)](https://archive.quake.world/clans/quadaver/) (1999-2003)
 * [Quake Clan Phantom (QCP)](https://archive.quake.world/clans/quake-clan-phantom/) (1998)
 * [Quake Klux Clan (QKC)](https://archive.quake.world/clans/quake-klux-clan/) (1998-1999)
 * [Rebellion of Thunder (RoT)](https://archive.quake.world/clans/rebellion-of-thunder/) (1999-2004)
