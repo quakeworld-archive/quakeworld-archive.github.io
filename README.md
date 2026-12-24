@@ -36,6 +36,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Da Swedish Mob (sWeMoB)](https://archive.quake.world/clans/da-swedish-mob/) (1997)
 * [Daltons](https://archive.quake.world/clans/daltons/) ([2000-2002](https://archive.quake.world/clans/daltons/), [1999-2001](https://archive.quake.world/clans/daltons-old/), [1999-2000](https://archive.quake.world/clans/daltons-older/))
 * [Death Team (Dt)](https://archive.quake.world/clans/death-team/) (2001-2003)
+* [Denial (DN)](https://archive.quake.world/clans/denial/) (2000-2002)
 * [DUST](https://archive.quake.world/clans/dust/) (1999)
 * [EarthQuake (EQ)](https://archive.quake.world/clans/earthquake/) (2003-2004)
 * [Eläintarha](https://archive.quake.world/clans/elaintarha/) (2003-2006)
