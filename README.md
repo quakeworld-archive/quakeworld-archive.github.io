@@ -8,6 +8,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) (2000-2005) - Multi-region QuakeWorld 4on4 TDM League
 * [Duelmania](https://archive.quake.world/duelmania/) (2001-2026) - Global QuakeWorld duel league
 * [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
+* [Nations Cup](https://archive.quake.world/nations-cup/) (2009) - QuakeWorld national team tournaments
 * [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2000-2011) - QuakeWorld 4on4 TDM league
 * [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) (2002-2026) - QuakeWorld LAN party
 * [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) (2004) - QuakeWorld 4on4 CTF league
