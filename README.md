@@ -18,6 +18,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
 
 ## Misc
+* [Challenge-TV](https://archive.quake.world/challenge-tv/) - Quake demo archive
 * [Fragtown](https://archive.quake.world/fragtown/) - Legendary FFA maps series
 * [Lame-Ever](https://archive.quake.world/lame-ever/) - Quake Comic
 * [qwdrama](https://archive.quake.world/qwdrama/) - QuakeWorld news, interviews, events, tutorials and more (2006-2009)
