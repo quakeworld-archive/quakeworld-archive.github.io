@@ -29,6 +29,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 
 ## Clan Websites
 * [America Must Die (AMD)](https://archive.quake.world/clans/america-must-die/) (2002-2003)
+* [American Gangsters (AG)](https://archive.quake.world/clans/american-gangsters/) (2000-2002)
 * [AntiQuad (AQ)](https://archive.quake.world/clans/antiquad/) (1999-2001)
 * [Anything Goes (aGo)](https://archive.quake.world/clans/anything-goes/) (2001)
 * [Asterisk (*)](https://archive.quake.world/clans/asterisk/) (2000-2001)
