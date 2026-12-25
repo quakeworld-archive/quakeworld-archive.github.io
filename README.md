@@ -14,6 +14,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [GetQuad!](https://archive.quake.world/getquad/) (2019-2022) - QuakeWorld 4on4 draft tournament series
 * [Nations Cup](https://archive.quake.world/nations-cup/) (2003-2009) - QuakeWorld national team tournaments
 * [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2000-2011) - QuakeWorld 4on4 TDM league
+* [No Kenya](https://archive.quake.world/nokenya/) (2005) - QuakeWorld 1on1 tournaments
 * [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) (2002-2026) - QuakeWorld LAN party
 * [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) (2004) - QuakeWorld 4on4 CTF league
 * [Salvation Draft League](https://archive.quake.world/salvation/) (2012-2013) - QuakeWorld 4on4 draft league
