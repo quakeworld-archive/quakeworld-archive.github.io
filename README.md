@@ -10,6 +10,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [ClanWarz](https://archive.quake.world/clanwarz/) (2010) - Polish QuakeWorld 4on4 TDM league
 * [Czech Quake](https://archive.quake.world/czech-quake/) (2006-2007) - QuakeWorld tournaments by quake.cz
 * [Duelmania](https://archive.quake.world/duelmania/) (2001-2026) - Global QuakeWorld duel league
+* [European Dope League (EDL)](https://archive.quake.world/edl/) (2003) - QuakeWorld 2on2 tournament
 * [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
 * [GetQuad!](https://archive.quake.world/getquad/) (2019-2022) - QuakeWorld 4on4 draft tournament series
 * [Hymn of Hope](https://archive.quake.world/hymn-of-hope/) (2012) - QuakeWorld 1on1 and 2on2 tournaments
