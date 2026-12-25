@@ -18,7 +18,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) (2004) - QuakeWorld 4on4 CTF league
 * [Salvation Draft League](https://archive.quake.world/salvation/) (2012-2013) - QuakeWorld 4on4 draft league
 * [The Big 4](https://archive.quake.world/thebig4/) (2025-2026) - QuakeWorld 4on4 TDM league
-* [trickery.net Team Deathmatch League (TTDML)](https://archive.quake.world/trickery-tdm/) (2004) - QuakeWorld 4on4 TDM league
+* [trickery.net Team Deathmatch League (TTDML)](https://archive.quake.world/trickery-tdml/) (2004) - QuakeWorld 4on4 TDM league
 * [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) (1999-2000) - QuakeWorld 4on4 TDM league
 * [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
 
