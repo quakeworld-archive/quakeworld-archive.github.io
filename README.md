@@ -14,6 +14,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
 * [GetQuad!](https://archive.quake.world/getquad/) (2019-2022) - QuakeWorld 4on4 draft tournament series
 * [Hymn of Hope](https://archive.quake.world/hymn-of-hope/) (2012) - QuakeWorld 1on1 and 2on2 tournaments
+* [Ignition](https://archive.quake.world/ignition/) (2007-2012) - QuakeWorld 1on1 rookie tournament series
 * [Nations Cup](https://archive.quake.world/nations-cup/) (2003-2009) - QuakeWorld national team tournaments
 * [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2000-2011) - QuakeWorld 4on4 TDM league
 * [No Kenya](https://archive.quake.world/nokenya/) (2005) - QuakeWorld 1on1 tournaments
