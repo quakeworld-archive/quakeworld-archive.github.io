@@ -20,6 +20,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Ownage](https://archive.quake.world/ownage/) (2007-2010) - QuakeWorld 1on1 tournament series
 * [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) (2002-2026) - QuakeWorld LAN party
 * [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) (2004) - QuakeWorld 4on4 CTF league
+* [QuakeWorld.US](https://archive.quake.world/quakeworld.us/) (2005-2006) - North American QuakeWorld leagues
 * [Qwenya](https://archive.quake.world/qwenya/) (2013) - QuakeWorld tournaments on custom maps
 * [Salvation Draft League](https://archive.quake.world/salvation/) (2012-2013) - QuakeWorld 4on4 draft league
 * [Summerjam 2007](https://archive.quake.world/summerjam/) (2007) - QuakeWorld 1on1 tournament
