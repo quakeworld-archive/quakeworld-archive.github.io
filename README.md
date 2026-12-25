@@ -6,7 +6,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 ## Tournaments
 * [Ad Mortem](https://archive.quake.world/admortem/) (2004) - QuakeWorld 4on4 TDM league
 * [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) (2000-2005) - Multi-region QuakeWorld 4on4 TDM League
-* [ClanRing](https://archive.quake.world/clanring/) (1998) - QuakeWorld CTF league
+* [ClanRing](https://archive.quake.world/clanring/) (1996-1998) - Quake TDM and CTF tournaments
 * [ClanWarz](https://archive.quake.world/clanwarz/) (2010) - Polish QuakeWorld 4on4 TDM league
 * [Czech Quake](https://archive.quake.world/czech-quake/) (2006-2007) - QuakeWorld tournaments by quake.cz
 * [Duelmania](https://archive.quake.world/duelmania/) (2001-2026) - Global QuakeWorld duel league
