@@ -4,48 +4,64 @@
 Contact **XantoM** at Quake.World discord if you have content to share.
 
 ## Tournaments
-* [Ad Mortem](https://archive.quake.world/admortem/) (2004) - QuakeWorld 4on4 TDM league
-* [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) (2000-2005) - Multi-region QuakeWorld 4on4 TDM League
-* [ClanRing](https://archive.quake.world/clanring/) (1996-1998) - Quake TDM and CTF tournaments
-* [ClanWarz](https://archive.quake.world/clanwarz/) (2010) - Polish QuakeWorld 4on4 TDM league
-* [Czech Quake](https://archive.quake.world/czech-quake/) (2006-2007) - QuakeWorld tournaments by quake.cz
-* [Duelmania](https://archive.quake.world/duelmania/) (2001-2026) - Global QuakeWorld duel league
-* [European Dope League (EDL)](https://archive.quake.world/european-dope-league/) (2003) - QuakeWorld 2on2 tournament
-* [European Quake League (EQL)](https://archive.quake.world/eql/) (2005-2016) - QuakeWorld 4on4 TDM league
-* [GetQuad!](https://archive.quake.world/getquad/) (2019-2022) - QuakeWorld 4on4 draft tournament series
-* [Hymn of Hope](https://archive.quake.world/hymn-of-hope/) (2012) - QuakeWorld 1on1 and 2on2 tournaments
-* [Ignition](https://archive.quake.world/ignition/) (2007-2012) - QuakeWorld 1on1 rookie tournament series
-* [Nations Cup](https://archive.quake.world/nations-cup/) (2003-2009) - QuakeWorld national team tournaments
-* [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2000-2011) - QuakeWorld 4on4 TDM league
-* [No Kenya](https://archive.quake.world/nokenya/) (2005) - QuakeWorld 1on1 tournaments
-* [Ownage](https://archive.quake.world/ownage/) (2007-2010) - QuakeWorld 1on1 tournament series
-* [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) (2002-2026) - QuakeWorld LAN party
-* [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) (2004) - QuakeWorld 4on4 CTF league
-* [QuakeWorld.US](https://archive.quake.world/quakeworld.us/) (2005-2006) - North American QuakeWorld leagues
-* [Qwenya](https://archive.quake.world/qwenya/) (2013) - QuakeWorld tournaments on custom maps
-* [Salvation Draft League](https://archive.quake.world/salvation/) (2012-2013) - QuakeWorld 4on4 draft league
-* [Summerjam 2007](https://archive.quake.world/summerjam/) (2007) - QuakeWorld 1on1 tournament
-* [The Big 4](https://archive.quake.world/thebig4/) (2025-2026) - QuakeWorld 4on4 TDM league
-* [trickery.net Team Deathmatch League (TTDML)](https://archive.quake.world/trickery-tdml/) (2004) - QuakeWorld 4on4 TDM league
-* [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) (1999-2000) - QuakeWorld 4on4 TDM league
-* [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
+
+| Years | Name | Description |
+| --- | --- | --- |
+| 2004 | [Ad Mortem](https://archive.quake.world/admortem/) | QuakeWorld 4on4 TDM league |
+| 2000-2005 | [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) | Multi-region QuakeWorld 4on4 TDM League |
+| 1996-1998 | [ClanRing](https://archive.quake.world/clanring/) | Quake TDM and CTF tournaments |
+| 2010 | [ClanWarz](https://archive.quake.world/clanwarz/) | Polish QuakeWorld 4on4 TDM league |
+| 2006-2007 | [Czech Quake](https://archive.quake.world/czech-quake/) | QuakeWorld tournaments by quake.cz |
+| 1997-2001 | [Danish Quake League](https://archive.quake.world/danish-quake-league/) | QuakeWorld 4on4 TDM league |
+| 2001-2026 | [Duelmania](https://archive.quake.world/duelmania/) | Global QuakeWorld duel league |
+| 2003 | [European Dope League (EDL)](https://archive.quake.world/european-dope-league/) | QuakeWorld 2on2 tournament |
+| 2005-2016 | [European Quake League (EQL)](https://archive.quake.world/eql/) | QuakeWorld 4on4 TDM league |
+| 2019-2022 | [GetQuad!](https://archive.quake.world/getquad/) | QuakeWorld 4on4 draft tournament series |
+| 2012 | [Hymn of Hope](https://archive.quake.world/hymn-of-hope/) | QuakeWorld 1on1 and 2on2 tournaments |
+| 2007-2012 | [Ignition](https://archive.quake.world/ignition/) | QuakeWorld 1on1 rookie tournament series |
+| 2011-2012 | [NA.QuakeWorld](https://archive.quake.world/na.quakeworld/) | North American QuakeWorld tournaments |
+| 2003-2009 | [Nations Cup](https://archive.quake.world/nations-cup/) | QuakeWorld national team tournaments |
+| 2000-2011 | [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) | QuakeWorld 4on4 TDM league |
+| 2005 | [No Kenya](https://archive.quake.world/nokenya/) | QuakeWorld 1on1 tournaments |
+| 2007-2010 | [Ownage](https://archive.quake.world/ownage/) | QuakeWorld 1on1 tournament series |
+| 2002-2026 | [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) | QuakeWorld LAN party |
+| 2004 | [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) | QuakeWorld 4on4 CTF league |
+| 2005-2006 | [QuakeWorld.US](https://archive.quake.world/quakeworld.us/) | North American QuakeWorld leagues |
+| 2013 | [Qwenya](https://archive.quake.world/qwenya/) | QuakeWorld tournaments on custom maps |
+| 2013-2016 | [Refragged](https://archive.quake.world/refragged/) | QuakeWorld tournament series |
+| 2012-2013 | [Salvation Draft League](https://archive.quake.world/salvation/) | QuakeWorld 4on4 draft league |
+| 2007 | [Summerjam 2007](https://archive.quake.world/summerjam/) | QuakeWorld 1on1 tournament |
+| 1997-1998 | [Swedish Quake League](https://archive.quake.world/swedish-quake-league/) | QuakeWorld 4on4 TDM league |
+| 2025-2026 | [The Big 4](https://archive.quake.world/thebig4/) | QuakeWorld 4on4 TDM league |
+| 2004 | [trickery.net Team Deathmatch League (TTDML)](https://archive.quake.world/trickery-tdml/) | QuakeWorld 4on4 TDM league |
+| 1999-2000 | [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) | QuakeWorld 4on4 TDM league |
+| 1999-2000 | [Villains](https://archive.quake.world/villains/) | QuakeWorld 4on4 TDM league |
 
 ## Misc
+* [Besmella-Quake](https://archive.quake.world/besmella-quake/) - Australian QuakeWorld community site (2000-2007)
 * [Challenge-TV](https://archive.quake.world/challenge-tv/) - Quake demo archive
 * [Fragtown](https://archive.quake.world/fragtown/) - Legendary FFA maps series
 * [Lame-Ever](https://archive.quake.world/lame-ever/) - Quake Comic
 * [qwdrama](https://archive.quake.world/qwdrama/) - QuakeWorld news, interviews, events, tutorials and more (2006-2009)
 
 ## Clan Websites
+<div class="clans" markdown="1">
+
+### A
 * [America Must Die (AMD)](https://archive.quake.world/clans/america-must-die/) (2002-2003)
 * [American Gangsters (AG)](https://archive.quake.world/clans/american-gangsters/) (2000-2002)
 * [AntiQuad (AQ)](https://archive.quake.world/clans/antiquad/) (1999-2001)
 * [Anything Goes (aGo)](https://archive.quake.world/clans/anything-goes/) (2001)
 * [Asterisk (*)](https://archive.quake.world/clans/asterisk/) (2000-2001)
+
+### B
 * [BOPbI Quake Clan (BOP)](https://archive.quake.world/clans/bopbi/) (1999-2002)
 * [Brothers of Metal (BoM)](https://archive.quake.world/clans/brothers-of-metal/) (1997-1998)
 * [Brutal Deluxe (BD)](https://archive.quake.world/clans/brutal-deluxe/) (1998)
+
+### C
 * [CAPSLOCK (CAPS)](https://archive.quake.world/clans/capslock/)
+* [Chopstick Ninjas (CN)](https://archive.quake.world/clans/chopstick-ninjas/) (2000-2007)
 * [Clan Malfunction (cMF)](https://archive.quake.world/clans/clan-malfunction/) ([2001-2006](https://archive.quake.world/clans/clan-malfunction/), [1999-2001](https://archive.quake.world/clans/clan-malfunction-old/))
 * [Clan McCloud (CMC)](https://archive.quake.world/clans/clan-mccloud/) (1996-1997)
 * [Clan Nine (9)](https://archive.quake.world/clans/clan-nine/) (1999)
@@ -56,16 +72,23 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Combat Plebs (CoP)](https://archive.quake.world/clans/combat-plebs/) ([1997-2000](https://archive.quake.world/clans/combat-plebs/), [1997](https://archive.quake.world/clans/combat-plebs-old/))
 * [Cult of the Shadow (CotS)](https://archive.quake.world/clans/cult-of-the-shadow/) (1996-1997)
 * [Cute](https://archive.quake.world/clans/cute/) (1997-1999)
+
+### D
 * [Da Swedish Mob (sWeMoB)](https://archive.quake.world/clans/da-swedish-mob/) (1997)
 * [Daltons](https://archive.quake.world/clans/daltons/) ([2000-2002](https://archive.quake.world/clans/daltons/), [1999-2001](https://archive.quake.world/clans/daltons-old/), [1999-2000](https://archive.quake.world/clans/daltons-older/))
 * [Death Team (Dt)](https://archive.quake.world/clans/death-team/) (2001-2003)
 * [Denial (DN)](https://archive.quake.world/clans/denial/) (2000-2002)
 * [DUST](https://archive.quake.world/clans/dust/) (1999)
+
+### E
 * [EarthQuake (EQ)](https://archive.quake.world/clans/earthquake/) (2003-2004)
 * [Eläintarha](https://archive.quake.world/clans/elaintarha/) (2003-2006)
 * [Euthanasia (E)](https://archive.quake.world/clans/euthanasia/) (1998-2003)
+
+### F
 * [FAK'in Idiots (FAK)](https://archive.quake.world/clans/fakin-idiots/) (1998-1999)
 * [Fallen Archangels (FA)](https://archive.quake.world/clans/fallen-archangels/) (1999)
+* [Finnish Allied Quakers (FAQ)](https://archive.quake.world/clans/finnish-allied-quakers/) (1996-1998)
 * [Firing Squad (FS)](https://archive.quake.world/clans/firing-squad/) (1998-2001)
 * [Flaming Fist (FF)](https://archive.quake.world/clans/flaming-fist/) (1999-2001)
 * [Followers of the Bananameister (FoB)](https://archive.quake.world/clans/followers-of-the-bananameister/) (1997-1999)
@@ -75,39 +98,65 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Fraggers United (FU)](https://archive.quake.world/clans/fraggers-united/) (1998-1999)
 * [Fragomatic](https://archive.quake.world/clans/fragomatic/) (2005)
 * [Fury](https://archive.quake.world/clans/fury/) (1997-1999)
+
+### G
 * [Galaxy (GLX)](https://archive.quake.world/clans/galaxy/) (1998-1999)
 * [Gods of Hellfire (GoH)](https://archive.quake.world/clans/gods-of-hellfire/) (1998-2003)
 * [Griffins Tappra Gossar (GTG)](https://archive.quake.world/clans/griffins-tappra-gossar/) (2004)
+
+### H
 * [Hell Patrol (HP)](https://archive.quake.world/clans/hell-patrol/) (2003-2004)
 * [HellFire (HF)](https://archive.quake.world/clans/hellfire/) ([2000-2003](https://archive.quake.world/clans/hellfire/), [1998](https://archive.quake.world/clans/hellfire-old/))
 * [Holy Devils (HD)](https://archive.quake.world/clans/holy-devils/) (1997)
 * [Hyvät, Pahat ja Rumat (HPR)](https://archive.quake.world/clans/hpr/) (1997-2001)
+
+### I
 * [Icon of Pain (IoP)](https://archive.quake.world/clans/icon-of-pain/) (1997-1998)
 * [Imperial Bounty Hunterz (iBh)](https://archive.quake.world/clans/imperial-bounty-hunterz/) (1998-2001)
 * [In Bloom (IB)](https://archive.quake.world/clans/in-bloom/) (2001-2003)
+
+### J
 * [Jägarna](https://archive.quake.world/clans/jagarna/) (2006)
+
+### K
 * [Knights of Darkness (KoD)](https://archive.quake.world/clans/knights-of-darkness/) (1996-2007)
 * [KrixHjelters (KH)](https://archive.quake.world/clans/krixhjelters/) (1996-1998)
+
+### L
 * [Lege Artis](https://archive.quake.world/clans/legeartis/) (2004)
 * [Loser Squadron (LS)](https://archive.quake.world/clans/loser-squadron/) (1998-2000)
+
+### M
 * [Mikke Mus Klan (MM)](https://archive.quake.world/clans/mikke-mus-klan/) (1997-1998)
+
+### N
 * [Nasty Beasts Inc. (NBI)](https://archive.quake.world/clans/nasty-beasts-inc/) (1996-1997)
 * [No Problem! (NP)](https://archive.quake.world/clans/no-problem/) (1998-1999)
 * [Not Available (N/A)](https://archive.quake.world/clans/not-available/) (1999)
+
+### O
 * [Ol Team](https://archive.quake.world/clans/ol-team/) (1998-2004)
 * [OL'ej to (OL)](https://archive.quake.world/clans/olej-to/) (1998-2000)
 * [Orkney Clan (OC)](https://archive.quake.world/clans/orkney-clan/) (2001-2002)
+
+### P
 * [Pain Makers Club (PMC)](https://archive.quake.world/clans/pain-makers-club/) (1998-2001)
 * [Paranoia (para)](https://archive.quake.world/clans/paranoia/) ([2001-2002](https://archive.quake.world/clans/paranoia/), [1998-2000](https://archive.quake.world/clans/paranoia-old/))
 * [Pause 4 Porno (P4P)](https://archive.quake.world/clans/pause-4-porno/) (2001)
 * [Perverted Angels (PtA)](https://archive.quake.world/clans/perverted-angels/) (1997-1999)
 * [PornoHiiret (CP)](https://archive.quake.world/clans/pornohiiret/) (1998-1999)
 * [Protectors of the Old Generation (POG)](https://archive.quake.world/clans/protectors-of-the-old-generation/) (1999-2000)
+
+### Q
 * [Qandrane](https://archive.quake.world/clans/qandrane/) (1999-2004)
 * [Quadaver (QUAD)](https://archive.quake.world/clans/quadaver/) (1999-2003)
 * [Quake Clan Phantom (QCP)](https://archive.quake.world/clans/quake-clan-phantom/) (1998)
 * [Quake Klux Clan (QKC)](https://archive.quake.world/clans/quake-klux-clan/) (1998-1999)
+
+### R
 * [Rebellion of Thunder (RoT)](https://archive.quake.world/clans/rebellion-of-thunder/) (1999-2004)
+
+### S
 * [Satanic Slaughter Clan (SSC)](https://archive.quake.world/clans/satanic-slaughter-clan/) (1997-2007)
 * [Schröt Kommando (SK)](https://archive.quake.world/clans/schroet-kommando/) (1997-1999)
 * [Shortys](https://archive.quake.world/clans/shortys/) (1999)
@@ -118,6 +167,8 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [STASI](https://archive.quake.world/clans/stasi/) (1997-1999)
 * [Swedish Chefs (SC)](https://archive.quake.world/clans/swedish-chefs/) ([1996-1999](https://archive.quake.world/clans/swedish-chefs/), [1996-1997](https://archive.quake.world/clans/swedish-chefs-old/))
 * [Swedish Royals (af SR)](https://archive.quake.world/clans/swedish-royals/) (1998-1999)
+
+### T
 * [Team Freedom](https://archive.quake.world/clans/team-freedom/) (2004-2005)
 * [The 4 Knights (4X)](https://archive.quake.world/clans/the-4-knights/) (1998-2000)
 * [The Axemen (oeks)](https://archive.quake.world/clans/the-axemen/) ([2004](https://archive.quake.world/clans/the-axemen/), [2003-2004](https://archive.quake.world/clans/the-axemen-old/))
@@ -128,6 +179,14 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [The Vicious Vikings (VV)](https://archive.quake.world/clans/vicious-vikings/) (1996-1999)
 * [The Viper Squad (tVS)](https://archive.quake.world/clans/the-viper-squad/) (1997-2000)
 * [Tribe of Tjernobyl (ToT)](https://archive.quake.world/clans/tribe-of-tjernobyl/) (2001-2004)
+
+### U
 * [Up Your Backpack (UYB)](https://archive.quake.world/clans/up-your-backpack/) (1996-1997)
+
+### W
 * [Warriors of the Realm (WR)](https://archive.quake.world/clans/warriors-of-the-realm/) (1997-2001)
+
+### Z
 * [Zetor (ZR)](https://archive.quake.world/clans/zetor/) (1998-2000)
+
+</div>
