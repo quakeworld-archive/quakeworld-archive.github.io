@@ -14,6 +14,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) (2000-2011) - QuakeWorld 4on4 TDM league
 * [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) (2002-2026) - QuakeWorld LAN party
 * [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) (2004) - QuakeWorld 4on4 CTF league
+* [Salvation Draft League](https://archive.quake.world/salvation/) (2012-2013) - QuakeWorld 4on4 draft league
 * [The Big 4](https://archive.quake.world/thebig4/) (2025-2026) - QuakeWorld 4on4 TDM league
 * [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) (1999-2000) - QuakeWorld 4on4 TDM league
 * [Villains](https://archive.quake.world/villains/) (1999-2000) - QuakeWorld 4on4 TDM league
