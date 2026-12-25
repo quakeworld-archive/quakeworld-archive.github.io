@@ -19,6 +19,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2019-2022 | [GetQuad!](https://archive.quake.world/getquad/) | QuakeWorld 4on4 draft tournament series |
 | 2012 | [Hymn of Hope](https://archive.quake.world/hymn-of-hope/) | QuakeWorld 1on1 and 2on2 tournaments |
 | 2007-2012 | [Ignition](https://archive.quake.world/ignition/) | QuakeWorld 1on1 rookie tournament series |
+| 2004 | [International Bot Challenge](https://archive.quake.world/international-bot-challenge/) | QuakeWorld LG Bot challenge |
 | 2011-2012 | [NA.QuakeWorld](https://archive.quake.world/na.quakeworld/) | North American QuakeWorld tournaments |
 | 2003-2009 | [Nations Cup](https://archive.quake.world/nations-cup/) | QuakeWorld national team tournaments |
 | 2000-2011 | [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) | QuakeWorld 4on4 TDM league |
