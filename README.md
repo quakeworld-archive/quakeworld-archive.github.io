@@ -139,6 +139,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Ol Team](https://archive.quake.world/clans/ol-team/) (1998-2004)
 * [OL'ej to (OL)](https://archive.quake.world/clans/olej-to/) (1998-2000)
 * [Orkney Clan (OC)](https://archive.quake.world/clans/orkney-clan/) (2001-2002)
+* [Outta Town All Stars (OTAS)](https://archive.quake.world/clans/outta-town-all-stars/) (2001-2005)
 
 ### P
 * [Pain Makers Club (PMC)](https://archive.quake.world/clans/pain-makers-club/) (1998-2001)
