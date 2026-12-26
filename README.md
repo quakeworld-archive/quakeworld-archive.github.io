@@ -104,6 +104,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Galaxy (GLX)](https://archive.quake.world/clans/galaxy/) (1998-1999)
 * [Gods of Hellfire (GoH)](https://archive.quake.world/clans/gods-of-hellfire/) (1998-2003)
 * [Griffins Tappra Gossar (GTG)](https://archive.quake.world/clans/griffins-tappra-gossar/) (2004)
+* [Gunsharks (GS)](https://archive.quake.world/clans/gunsharks/) (1997)
 
 ### H
 * [Hell Patrol (HP)](https://archive.quake.world/clans/hell-patrol/) (2003-2004)
@@ -154,6 +155,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Quadaver (QUAD)](https://archive.quake.world/clans/quadaver/) (1999-2003)
 * [Quake Clan Phantom (QCP)](https://archive.quake.world/clans/quake-clan-phantom/) (1998)
 * [Quake Klux Clan (QKC)](https://archive.quake.world/clans/quake-klux-clan/) (1998-1999)
+* [Quake Police Department (QPD)](https://archive.quake.world/clans/quake-police-department/) (1996-1998)
 
 ### R
 * [Rebellion of Thunder (RoT)](https://archive.quake.world/clans/rebellion-of-thunder/) (1999-2004)
