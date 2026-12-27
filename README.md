@@ -29,7 +29,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2004 | [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) | QuakeWorld 4on4 CTF league |
 | 2005-2006 | [QuakeWorld.US](https://archive.quake.world/quakeworld.us/) | North American QuakeWorld leagues |
 | 2013 | [Qwenya](https://archive.quake.world/qwenya/) | QuakeWorld tournaments on custom maps |
-| 2013-2016 | [Refragged](https://archive.quake.world/refragged/) | QuakeWorld tournament series |
+| 2013-2016 | [Refragged](https://archive.quake.world/refragged/tournaments/) | QuakeWorld tournament series |
 | 2012-2013 | [Salvation Draft League](https://archive.quake.world/salvation/) | QuakeWorld 4on4 draft league |
 | 2007 | [Summerjam 2007](https://archive.quake.world/summerjam/) | QuakeWorld 1on1 tournament |
 | 1997-1998 | [Swedish Quake League](https://archive.quake.world/swedish-quake-league/) | QuakeWorld 4on4 TDM league |
@@ -44,6 +44,8 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Fragtown](https://archive.quake.world/fragtown/) - Legendary FFA maps series
 * [Lame-Ever](https://archive.quake.world/lame-ever/) - Quake Comic
 * [qwdrama](https://archive.quake.world/qwdrama/) - QuakeWorld news, interviews, events, tutorials and more (2006-2009)
+* [Refragged](https://archive.quake.world/refragged/community/) - QuakeWorld community site (2003-2006)
+* [Refragged blog](https://archive.quake.world/refragged/blog/) - QuakeWorld news (2009-2011)
 
 ## Clan Websites
 <div class="clans" markdown="1">
