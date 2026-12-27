@@ -51,6 +51,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 <div class="clans" markdown="1">
 
 ### A
+* [Aesir (AE)](https://archive.quake.world/clans/aesir/) (1996-1999)
 * [America Must Die (AMD)](https://archive.quake.world/clans/america-must-die/) (2002-2003)
 * [American Gangsters (AG)](https://archive.quake.world/clans/american-gangsters/) (2000-2002)
 * [AntiQuad (AQ)](https://archive.quake.world/clans/antiquad/) (1999-2001)
@@ -66,14 +67,12 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 ### C
 * [CAPSLOCK (CAPS)](https://archive.quake.world/clans/capslock/)
 * [Chopstick Ninjas (CN)](https://archive.quake.world/clans/chopstick-ninjas/) (2000-2007)
-* [Clan Aesir (AE)](https://archive.quake.world/clans/aesir/) (1996-1999)
 * [Clan C6 (C6)](https://archive.quake.world/clans/clan-c6/) (2001-2002)
 * [Clan Malfunction (cMF)](https://archive.quake.world/clans/clan-malfunction/) ([2001-2006](https://archive.quake.world/clans/clan-malfunction/), [1999-2001](https://archive.quake.world/clans/clan-malfunction-old/))
 * [Clan McCloud (CMC)](https://archive.quake.world/clans/clan-mccloud/) (1996-1997)
 * [Clan Nine (9)](https://archive.quake.world/clans/clan-nine/) (1999)
 * [Clan RA (RA)](https://archive.quake.world/clans/clan-ra/) (1997-1998)
 * [Clan Sauna (CS)](https://archive.quake.world/clans/clan-sauna/) (2000)
-* [Clan Sudet (SDT)](https://archive.quake.world/clans/clan-sudet/) (1998-2000)
 * [Clan Z](https://archive.quake.world/clans/clan-z/) (1998-2000)
 * [Combat Plebs (CoP)](https://archive.quake.world/clans/combat-plebs/) ([1997-2000](https://archive.quake.world/clans/combat-plebs/), [1997](https://archive.quake.world/clans/combat-plebs-old/))
 * [Cult of the Shadow (CotS)](https://archive.quake.world/clans/cult-of-the-shadow/) (1996-1997)
@@ -174,6 +173,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Spartacus (=S=)](https://archive.quake.world/clans/spartacus/) (1998-1999)
 * [Sqeletons With Style (SwS)](https://archive.quake.world/clans/sqeletons-with-style/) (1998-2000)
 * [STASI](https://archive.quake.world/clans/stasi/) (1997-1999)
+* [Sudet (SDT)](https://archive.quake.world/clans/sudet/) (1998-2000)
 * [Swedish Chefs (SC)](https://archive.quake.world/clans/swedish-chefs/) ([1996-1999](https://archive.quake.world/clans/swedish-chefs/), [1996-1997](https://archive.quake.world/clans/swedish-chefs-old/))
 * [Swedish Royals (af SR)](https://archive.quake.world/clans/swedish-royals/) (1998-1999)
 
