@@ -13,7 +13,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2003 | [ClanBase QuakeWorld DM Cup](https://archive.quake.world/clanbase-qwcup/) | 4on4 TDM cups |
 | 1996-1998 | [ClanRing](https://archive.quake.world/clanring/) | Quake TDM and CTF tournaments |
 | 2010 | [ClanWarz](https://archive.quake.world/clanwarz/) | Polish QuakeWorld 4on4 TDM league |
-| 2006-2007 | [Czech Quake Events (CQE)](https://archive.quake.world/czech-quake/) | QuakeWorld tournaments by quake.cz |
+| 2003-2006 | [Czech Quake Events (CQE)](https://archive.quake.world/czech-quake-events/) | Czech 1on1 and 2on2 tournaments |
 | 1997-2001 | [Danish Quake League (DQL)](https://archive.quake.world/danish-quake-league/) | QuakeWorld 4on4 TDM league |
 | 2001-2026 | [Duelmania](https://archive.quake.world/duelmania/) | Global QuakeWorld duel league |
 | 2005-2006 | [Endif Quake World Tournament (EQWT)](https://archive.quake.world/endif-quake-world-tournament/) | Endif tournaments |
@@ -30,6 +30,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 1997-1998 | [Open Nordic Capture League (ONCLE)](https://archive.quake.world/open-nordic-capture-league/) | 4on4 CTF league |
 | 2007-2010 | [Ownage](https://archive.quake.world/ownage/) | QuakeWorld 1on1 tournament series |
 | 1997 | [Oxford Intercollege Quake League](https://archive.quake.world/oxford-intercollege-quake-league/) | TDM league between Oxford colleges |
+| 2006-2007 | [Prazdninova Sparka](https://archive.quake.world/prazdninova-sparka/) | Czech tournaments by quake.cz |
 | 2002-2026 | [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) | QuakeWorld LAN party |
 | 1997 | [Quake SM 97](https://archive.quake.world/quake-sm-97/) | Swedish championship, FFA and 4on4 |
 | 2004 | [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) | QuakeWorld 4on4 CTF league |
