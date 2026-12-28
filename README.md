@@ -47,6 +47,9 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Refragged](https://archive.quake.world/refragged/community/) - QuakeWorld community site (2003-2006)
 * [Refragged blog](https://archive.quake.world/refragged/blog/) - QuakeWorld news (2009-2011)
 
+## National Teams
+* [National teams](https://archive.quake.world/national-teams/) - Websites of QuakeWorld national teams and an overview of their matches (1997-1998)
+
 ## Clan Websites
 <div class="clans" markdown="1">
 
@@ -57,9 +60,12 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [AntiQuad (AQ)](https://archive.quake.world/clans/antiquad/) (1999-2001)
 * [Anything Goes (aGo)](https://archive.quake.world/clans/anything-goes/) (2001)
 * [Apocalypse 2000 (a2k)](https://archive.quake.world/clans/apocalypse-2000/) (2000-2004)
+* [Artists of Death (AD)](https://archive.quake.world/clans/artists-of-death/) (1997-1999)
 * [Asterisk (*)](https://archive.quake.world/clans/asterisk/) (2000-2001)
 
 ### B
+* [Barbarians (BAR)](https://archive.quake.world/clans/barbarians/) (1997-2001)
+* [Batida Swing (BS)](https://archive.quake.world/clans/batida-swing/) (2004)
 * [BOPbI Quake Clan (BOP)](https://archive.quake.world/clans/bopbi/) (1999-2002)
 * [Brothers of Metal (BoM)](https://archive.quake.world/clans/brothers-of-metal/) (1997-1998)
 * [Brutal Deluxe (BD)](https://archive.quake.world/clans/brutal-deluxe/) (1998)
@@ -68,9 +74,11 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [CAPSLOCK (CAPS)](https://archive.quake.world/clans/capslock/)
 * [Chopstick Ninjas (CN)](https://archive.quake.world/clans/chopstick-ninjas/) (2000-2007)
 * [Clan C6 (C6)](https://archive.quake.world/clans/clan-c6/) (2001-2002)
+* [Clan Cube Squad (CCS)](https://archive.quake.world/clans/clan-cube-squad/) (2004-2008)
 * [Clan Malfunction (cMF)](https://archive.quake.world/clans/clan-malfunction/) ([2001-2006](https://archive.quake.world/clans/clan-malfunction/), [1999-2001](https://archive.quake.world/clans/clan-malfunction-old/))
 * [Clan McCloud (CMC)](https://archive.quake.world/clans/clan-mccloud/) (1996-1997)
 * [Clan Nine (9)](https://archive.quake.world/clans/clan-nine/) (1999)
+* [Clan Phantasm](https://archive.quake.world/clans/clan-phantasm/) (1997-2000)
 * [Clan RA (RA)](https://archive.quake.world/clans/clan-ra/) (1997-1998)
 * [Clan Sauna (CS)](https://archive.quake.world/clans/clan-sauna/) (2000)
 * [Clan Z](https://archive.quake.world/clans/clan-z/) (1998-2000)
@@ -82,12 +90,15 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Da Swedish Mob (sWeMoB)](https://archive.quake.world/clans/da-swedish-mob/) (1997)
 * [Daltons](https://archive.quake.world/clans/daltons/) ([2000-2002](https://archive.quake.world/clans/daltons/), [1999-2001](https://archive.quake.world/clans/daltons-old/), [1999-2000](https://archive.quake.world/clans/daltons-older/))
 * [Death Team (Dt)](https://archive.quake.world/clans/death-team/) (2001-2003)
+* [Demonic Core (DC)](https://archive.quake.world/clans/demonic-core/) (1996-1998)
 * [Denial (DN)](https://archive.quake.world/clans/denial/) (2000-2002)
 * [DUST](https://archive.quake.world/clans/dust/) (1999)
+* [Dybbuk (DYB)](https://archive.quake.world/clans/dybbuk/) (1999-2007)
 
 ### E
 * [EarthQuake (EQ)](https://archive.quake.world/clans/earthquake/) (2003-2004)
 * [Eläintarha](https://archive.quake.world/clans/elaintarha/) (2003-2006)
+* [EnslaveD (ED)](https://archive.quake.world/clans/enslaved/) (2001-2002)
 * [Euthanasia (E)](https://archive.quake.world/clans/euthanasia/) (1998-2003)
 
 ### F
@@ -96,21 +107,25 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Finnish Allied Quakers (FAQ)](https://archive.quake.world/clans/finnish-allied-quakers/) (1996-1998)
 * [Firing Squad (FS)](https://archive.quake.world/clans/firing-squad/) (1998-2001)
 * [Flaming Fist (FF)](https://archive.quake.world/clans/flaming-fist/) (1999-2001)
+* [FLC](https://archive.quake.world/clans/flc/)
 * [Followers of the Bananameister (FoB)](https://archive.quake.world/clans/followers-of-the-bananameister/) (1997-1999)
 * [Force 9 (F9)](https://archive.quake.world/clans/force-9/) (1998-1999)
 * [Force Majeure (FoM)](https://archive.quake.world/clans/force-majeure/) (1998-1999)
 * [Four Kings (4K)](https://archive.quake.world/clans/four-kings/) (1999-2001)
 * [Fraggers United (FU)](https://archive.quake.world/clans/fraggers-united/) (1998-1999)
 * [Fragomatic](https://archive.quake.world/clans/fragomatic/) (2005)
+* [Frames Per Second (FIPS)](https://archive.quake.world/clans/frames-per-second/) (2002-2004)
 * [Fury](https://archive.quake.world/clans/fury/) (1997-1999)
 
 ### G
 * [Galaxy (GLX)](https://archive.quake.world/clans/galaxy/) (1998-1999)
+* [Gauntlet (GT)](https://archive.quake.world/clans/gauntlet/) (1999-2003)
 * [Gods of Hellfire (GoH)](https://archive.quake.world/clans/gods-of-hellfire/) (1998-2003)
 * [Griffins Tappra Gossar (GTG)](https://archive.quake.world/clans/griffins-tappra-gossar/) (2004)
 * [Gunsharks (GS)](https://archive.quake.world/clans/gunsharks/) (1997)
 
 ### H
+* [Hand of God (HOGod)](https://archive.quake.world/clans/hand-of-god/) (1997-1998)
 * [Hell Patrol (HP)](https://archive.quake.world/clans/hell-patrol/) (2003-2004)
 * [HellFire (HF)](https://archive.quake.world/clans/hellfire/) ([2000-2003](https://archive.quake.world/clans/hellfire/), [1998](https://archive.quake.world/clans/hellfire-old/))
 * [Holy Devils (HD)](https://archive.quake.world/clans/holy-devils/) (1997)
@@ -133,6 +148,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Loser Squadron (LS)](https://archive.quake.world/clans/loser-squadron/) (1998-2000)
 
 ### M
+* [Mean Machine (MM)](https://archive.quake.world/clans/mean-machine/) (2007)
 * [Mikke Mus Klan (MM)](https://archive.quake.world/clans/mikke-mus-klan/) (1997-1998)
 
 ### N
@@ -168,12 +184,14 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 ### S
 * [Satanic Slaughter Clan (SSC)](https://archive.quake.world/clans/satanic-slaughter-clan/) (1997-2007)
 * [Schröt Kommando (SK)](https://archive.quake.world/clans/schroet-kommando/) (1997-1999)
+* [Seven of Spades (SoS)](https://archive.quake.world/clans/seven-of-spades/) (1997-2001)
 * [Shortys](https://archive.quake.world/clans/shortys/) (1999)
 * [Slackers (SR)](https://archive.quake.world/clans/slackers/) (2001-2007)
 * [Slackers II (SR2)](https://archive.quake.world/clans/slackers-2/) (2007)
 * [Spartacus (=S=)](https://archive.quake.world/clans/spartacus/) (1998-1999)
 * [Sqeletons With Style (SwS)](https://archive.quake.world/clans/sqeletons-with-style/) (1998-2000)
 * [STASI](https://archive.quake.world/clans/stasi/) (1997-1999)
+* [Suddendeath (SD)](https://archive.quake.world/clans/suddendeath/) (2004-2013)
 * [Sudet (SDT)](https://archive.quake.world/clans/sudet/) (1998-2000)
 * [Swedish Chefs (SC)](https://archive.quake.world/clans/swedish-chefs/) ([1996-1999](https://archive.quake.world/clans/swedish-chefs/), [1996-1997](https://archive.quake.world/clans/swedish-chefs-old/))
 * [Swedish Royals (af SR)](https://archive.quake.world/clans/swedish-royals/) (1998-1999)
@@ -183,8 +201,13 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [The 4 Knights (4X)](https://archive.quake.world/clans/the-4-knights/) (1998-2000)
 * [The Axemen (oeks)](https://archive.quake.world/clans/the-axemen/) ([2004](https://archive.quake.world/clans/the-axemen/), [2003-2004](https://archive.quake.world/clans/the-axemen-old/))
 * [The Criminals (TEC)](https://archive.quake.world/clans/the-criminals/) (1999-2002)
+* [The Dark Icemarines (TDI)](https://archive.quake.world/clans/the-dark-icemarines/) (2000-2001)
+* [The Fallen Angels (FA)](https://archive.quake.world/clans/the-fallen-angels/) (1998-2001)
+* [The Fragging Pumpkins (TFP)](https://archive.quake.world/clans/the-fragging-pumpkins/) (2000-2003)
+* [The Hellraisers (Hell)](https://archive.quake.world/clans/the-hellraisers/) (1997)
 * [The Killer Bunnies (TKB)](https://archive.quake.world/clans/the-killer-bunnies/) (1998-2000)
 * [The Lone Wolfs (TLW)](https://archive.quake.world/clans/the-lone-wolfs/) (1999-2000)
+* [The Quake Lords (QL)](https://archive.quake.world/clans/the-quake-lords/) (1996-2000)
 * [The Teddy Bears (TB)](https://archive.quake.world/clans/the-teddy-bears/) (1996-1998)
 * [The Vicious Vikings (VV)](https://archive.quake.world/clans/vicious-vikings/) (1996-1999)
 * [The Viper Squad (tVS)](https://archive.quake.world/clans/the-viper-squad/) (1997-2000)
