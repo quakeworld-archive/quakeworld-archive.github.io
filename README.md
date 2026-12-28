@@ -45,6 +45,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 1999-2000 | [TopTen](https://archive.quake.world/topten/) | Finnish 4on4 TDM league |
 | 2004 | [trickery.net Team Deathmatch League (TTDML)](https://archive.quake.world/trickery-tdml/) | QuakeWorld 4on4 TDM league |
 | 1999 | [True Gamers Invitational (TGI)](https://archive.quake.world/true-gamers-invitational/) | 1on1 LAN tournament in Sweden |
+| 2003 | [Tyumen Quake Association (TQA)](https://archive.quake.world/tyumen-quake-association/) | LAN tournaments in Tyumen, Russia |
 | 1999-2000 | [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) | QuakeWorld 4on4 TDM league |
 | 1999-2000 | [Villains](https://archive.quake.world/villains/) | QuakeWorld 4on4 TDM league |
 
