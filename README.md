@@ -27,6 +27,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2003-2009 | [Nations Cup](https://archive.quake.world/nations-cup/) | QuakeWorld national team tournaments |
 | 2000-2011 | [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) | QuakeWorld 4on4 TDM league |
 | 2005 | [No Kenya](https://archive.quake.world/nokenya/) | QuakeWorld 1on1 tournaments |
+| 1997-1998 | [Open Nordic Capture League (ONCLE)](https://archive.quake.world/open-nordic-capture-league/) | 4on4 CTF league |
 | 2007-2010 | [Ownage](https://archive.quake.world/ownage/) | QuakeWorld 1on1 tournament series |
 | 1997 | [Oxford Intercollege Quake League](https://archive.quake.world/oxford-intercollege-quake-league/) | TDM league between Oxford colleges |
 | 2002-2026 | [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) | QuakeWorld LAN party |
