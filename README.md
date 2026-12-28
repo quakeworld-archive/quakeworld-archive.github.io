@@ -204,6 +204,7 @@ See also [National Teams](https://archive.quake.world/national-teams/) from 1997
 * [Suddendeath (SD)](https://archive.quake.world/clans/suddendeath/) (2004-2013)
 * [Sudet (SDT)](https://archive.quake.world/clans/sudet/) (1998-2000)
 * [Swedish Chefs (SC)](https://archive.quake.world/clans/swedish-chefs/) ([1996-1999](https://archive.quake.world/clans/swedish-chefs/), [1996-1997](https://archive.quake.world/clans/swedish-chefs-old/))
+* [Swedish Peace and Arbitration Society (SPAS)](https://archive.quake.world/clans/swedish-peace-and-arbitration-society/) (1997-1998)
 * [Swedish Royals (af SR)](https://archive.quake.world/clans/swedish-royals/) (1998-1999)
 
 ### T
