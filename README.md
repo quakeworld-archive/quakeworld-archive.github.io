@@ -13,10 +13,10 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2003 | [ClanBase QuakeWorld DM Cup](https://archive.quake.world/clanbase-qwcup/) | 4on4 TDM cups |
 | 1996-1998 | [ClanRing](https://archive.quake.world/clanring/) | Quake TDM and CTF tournaments |
 | 2010 | [ClanWarz](https://archive.quake.world/clanwarz/) | Polish QuakeWorld 4on4 TDM league |
-| 2006-2007 | [Czech Quake](https://archive.quake.world/czech-quake/) | QuakeWorld tournaments by quake.cz |
+| 2006-2007 | [Czech Quake Events (CQE)](https://archive.quake.world/czech-quake/) | QuakeWorld tournaments by quake.cz |
 | 1997-2001 | [Danish Quake League (DQL)](https://archive.quake.world/danish-quake-league/) | QuakeWorld 4on4 TDM league |
 | 2001-2026 | [Duelmania](https://archive.quake.world/duelmania/) | Global QuakeWorld duel league |
-| 2005-2006 | [EQWT](https://archive.quake.world/endif-quake-world-tournament/) | Endif tournaments |
+| 2005-2006 | [Endif Quake World Tournament (EQWT)](https://archive.quake.world/endif-quake-world-tournament/) | Endif tournaments |
 | 2003 | [European Dope League (EDL)](https://archive.quake.world/european-dope-league/) | QuakeWorld 2on2 tournament |
 | 2005-2016 | [European Quake League (EQL)](https://archive.quake.world/eql/) | QuakeWorld 4on4 TDM league |
 | 2019-2022 | [GetQuad!](https://archive.quake.world/getquad/) | QuakeWorld 4on4 draft tournament series |
