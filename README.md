@@ -41,6 +41,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2007 | [Summerjam 2007](https://archive.quake.world/summerjam/) | QuakeWorld 1on1 tournament |
 | 1997-1998 | [Swedish Quake League (SQL)](https://archive.quake.world/swedish-quake-league/) | QuakeWorld 4on4 TDM league |
 | 2025-2026 | [The Big 4](https://archive.quake.world/thebig4/) | QuakeWorld 4on4 TDM league |
+| 1999-2000 | [TopTen](https://archive.quake.world/topten/) | Finnish 4on4 TDM league |
 | 2004 | [trickery.net Team Deathmatch League (TTDML)](https://archive.quake.world/trickery-tdml/) | QuakeWorld 4on4 TDM league |
 | 1999 | [True Gamers Invitational (TGI)](https://archive.quake.world/true-gamers-invitational/) | 1on1 LAN tournament in Sweden |
 | 1999-2000 | [UK Clan League (UKCL)](https://archive.quake.world/ukcl/) | QuakeWorld 4on4 TDM league |
