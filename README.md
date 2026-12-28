@@ -47,10 +47,9 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Refragged](https://archive.quake.world/refragged/community/) - QuakeWorld community site (2003-2006)
 * [Refragged blog](https://archive.quake.world/refragged/blog/) - QuakeWorld news (2009-2011)
 
-## National Teams
-* [National teams](https://archive.quake.world/national-teams/) - Websites of QuakeWorld national teams and an overview of their matches (1997-1998)
-
 ## Clan Websites
+See also [National Teams](https://archive.quake.world/national-teams/) from 1997 (<img class="flag" src="https://archive.quake.world/flags/dk.svg" alt=""> [Denmark](https://archive.quake.world/national-teams/team-denmark/), <img class="flag" src="https://archive.quake.world/flags/de.svg" alt=""> [Germany](https://archive.quake.world/national-teams/team-germany/), <img class="flag" src="https://archive.quake.world/flags/no.svg" alt=""> [Norway](https://archive.quake.world/national-teams/team-norway/), <img class="flag" src="https://archive.quake.world/flags/se.svg" alt=""> [Sweden](https://archive.quake.world/national-teams/team-sweden/), <img class="flag" src="https://archive.quake.world/flags/se.svg" alt=""> [Sweden Modem](https://archive.quake.world/national-teams/team-sweden-modem/), <img class="flag" src="https://archive.quake.world/flags/gb.svg" alt=""> [United Kingdom](https://archive.quake.world/national-teams/team-united-kingdom/))
+
 <div class="clans" markdown="1">
 
 ### A
@@ -223,3 +222,4 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Zetor (ZR)](https://archive.quake.world/clans/zetor/) (1998-2000)
 
 </div>
+
