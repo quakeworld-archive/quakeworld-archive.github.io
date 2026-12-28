@@ -36,6 +36,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2004 | [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) | QuakeWorld 4on4 CTF league |
 | 2005-2006 | [QuakeWorld.US](https://archive.quake.world/quakeworld.us/) | North American QuakeWorld leagues |
 | 2013 | [Qwenya](https://archive.quake.world/qwenya/) | QuakeWorld tournaments on custom maps |
+| 1997 | [Red Annihilation](https://archive.quake.world/red-annihilation/) | Quake 1on1 tournament by id Software, finals at E3 in Atlanta |
 | 2013-2016 | [Refragged](https://archive.quake.world/refragged/tournaments/) | QuakeWorld tournament series |
 | 2012-2013 | [Salvation Draft League](https://archive.quake.world/salvation/) | QuakeWorld 4on4 draft league |
 | 1999-2001 | [SummerCup](https://archive.quake.world/summercup/) | Finnish QuakeWorld 4on4 TDM tournaments |
