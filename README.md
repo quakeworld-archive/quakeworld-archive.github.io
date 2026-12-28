@@ -7,6 +7,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 
 | Years | Name | Description |
 | --- | --- | --- |
+| 2000-2001 | [0wn4g3](https://archive.quake.world/0wn4g3/) | German QuakeWorld 4on4 TDM league |
 | 2004 | [Ad Mortem](https://archive.quake.world/admortem/) | QuakeWorld 4on4 TDM league |
 | 2000-2005 | [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) | Multi-region QuakeWorld 4on4 TDM League |
 | 1996-1998 | [ClanRing](https://archive.quake.world/clanring/) | Quake TDM and CTF tournaments |
@@ -14,6 +15,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2006-2007 | [Czech Quake](https://archive.quake.world/czech-quake/) | QuakeWorld tournaments by quake.cz |
 | 1997-2001 | [Danish Quake League](https://archive.quake.world/danish-quake-league/) | QuakeWorld 4on4 TDM league |
 | 2001-2026 | [Duelmania](https://archive.quake.world/duelmania/) | Global QuakeWorld duel league |
+| 2005-2006 | [EQWT](https://archive.quake.world/endif-quake-world-tournament/) | Endif tournaments |
 | 2003 | [European Dope League (EDL)](https://archive.quake.world/european-dope-league/) | QuakeWorld 2on2 tournament |
 | 2005-2016 | [European Quake League (EQL)](https://archive.quake.world/eql/) | QuakeWorld 4on4 TDM league |
 | 2019-2022 | [GetQuad!](https://archive.quake.world/getquad/) | QuakeWorld 4on4 draft tournament series |
@@ -26,6 +28,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2005 | [No Kenya](https://archive.quake.world/nokenya/) | QuakeWorld 1on1 tournaments |
 | 2007-2010 | [Ownage](https://archive.quake.world/ownage/) | QuakeWorld 1on1 tournament series |
 | 2002-2026 | [QHLAN (Quake-o-Holics LAN)](https://archive.quake.world/qhlan/) | QuakeWorld LAN party |
+| 1997 | [Quake SM 97](https://archive.quake.world/quake-sm-97/) | Swedish championship, FFA and 4on4 |
 | 2004 | [QuakeWorld Capture League (QWCL)](https://archive.quake.world/qwcl/) | QuakeWorld 4on4 CTF league |
 | 2005-2006 | [QuakeWorld.US](https://archive.quake.world/quakeworld.us/) | North American QuakeWorld leagues |
 | 2013 | [Qwenya](https://archive.quake.world/qwenya/) | QuakeWorld tournaments on custom maps |
