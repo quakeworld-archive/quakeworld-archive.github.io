@@ -10,6 +10,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2000-2001 | [0wn4g3](https://archive.quake.world/0wn4g3/) | German QuakeWorld 4on4 TDM league |
 | 2004 | [Ad Mortem](https://archive.quake.world/admortem/) | QuakeWorld 4on4 TDM league |
 | 2000-2005 | [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) | Multi-region QuakeWorld 4on4 TDM League |
+| 2003 | [ClanBase QuakeWorld DM Cup](https://archive.quake.world/clanbase-qwcup/) | 4on4 TDM cups |
 | 1996-1998 | [ClanRing](https://archive.quake.world/clanring/) | Quake TDM and CTF tournaments |
 | 2010 | [ClanWarz](https://archive.quake.world/clanwarz/) | Polish QuakeWorld 4on4 TDM league |
 | 2006-2007 | [Czech Quake](https://archive.quake.world/czech-quake/) | QuakeWorld tournaments by quake.cz |
