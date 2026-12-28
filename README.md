@@ -35,6 +35,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2013 | [Qwenya](https://archive.quake.world/qwenya/) | QuakeWorld tournaments on custom maps |
 | 2013-2016 | [Refragged](https://archive.quake.world/refragged/tournaments/) | QuakeWorld tournament series |
 | 2012-2013 | [Salvation Draft League](https://archive.quake.world/salvation/) | QuakeWorld 4on4 draft league |
+| 1999-2001 | [SummerCup](https://archive.quake.world/summercup/) | Finnish QuakeWorld 4on4 TDM tournaments |
 | 2007 | [Summerjam 2007](https://archive.quake.world/summerjam/) | QuakeWorld 1on1 tournament |
 | 1997-1998 | [Swedish Quake League](https://archive.quake.world/swedish-quake-league/) | QuakeWorld 4on4 TDM league |
 | 2025-2026 | [The Big 4](https://archive.quake.world/thebig4/) | QuakeWorld 4on4 TDM league |
