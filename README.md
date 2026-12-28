@@ -9,12 +9,12 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | --- | --- | --- |
 | 2000-2001 | [0wn4g3](https://archive.quake.world/0wn4g3/) | German QuakeWorld 4on4 TDM league |
 | 2004 | [Ad Mortem](https://archive.quake.world/admortem/) | QuakeWorld 4on4 TDM league |
-| 2000-2005 | [Challenge Smackdown](https://archive.quake.world/challenge-smackdown/) | Multi-region QuakeWorld 4on4 TDM League |
+| 2000-2005 | [Challenge Smackdown (SD)](https://archive.quake.world/challenge-smackdown/) | Multi-region QuakeWorld 4on4 TDM League |
 | 2003 | [ClanBase QuakeWorld DM Cup](https://archive.quake.world/clanbase-qwcup/) | 4on4 TDM cups |
 | 1996-1998 | [ClanRing](https://archive.quake.world/clanring/) | Quake TDM and CTF tournaments |
 | 2010 | [ClanWarz](https://archive.quake.world/clanwarz/) | Polish QuakeWorld 4on4 TDM league |
 | 2006-2007 | [Czech Quake](https://archive.quake.world/czech-quake/) | QuakeWorld tournaments by quake.cz |
-| 1997-2001 | [Danish Quake League](https://archive.quake.world/danish-quake-league/) | QuakeWorld 4on4 TDM league |
+| 1997-2001 | [Danish Quake League (DQL)](https://archive.quake.world/danish-quake-league/) | QuakeWorld 4on4 TDM league |
 | 2001-2026 | [Duelmania](https://archive.quake.world/duelmania/) | Global QuakeWorld duel league |
 | 2005-2006 | [EQWT](https://archive.quake.world/endif-quake-world-tournament/) | Endif tournaments |
 | 2003 | [European Dope League (EDL)](https://archive.quake.world/european-dope-league/) | QuakeWorld 2on2 tournament |
@@ -22,7 +22,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2019-2022 | [GetQuad!](https://archive.quake.world/getquad/) | QuakeWorld 4on4 draft tournament series |
 | 2012 | [Hymn of Hope](https://archive.quake.world/hymn-of-hope/) | QuakeWorld 1on1 and 2on2 tournaments |
 | 2007-2012 | [Ignition](https://archive.quake.world/ignition/) | QuakeWorld 1on1 rookie tournament series |
-| 2004 | [International Bot Challenge](https://archive.quake.world/international-bot-challenge/) | QuakeWorld LG Bot challenge |
+| 2004 | [International Bot Challenge (IBC)](https://archive.quake.world/international-bot-challenge/) | QuakeWorld LG Bot challenge |
 | 2011-2012 | [NA.QuakeWorld](https://archive.quake.world/na.quakeworld/) | North American QuakeWorld tournaments |
 | 2003-2009 | [Nations Cup](https://archive.quake.world/nations-cup/) | QuakeWorld national team tournaments |
 | 2000-2011 | [Nations Quake Rank (NQR)](https://archive.quake.world/nqr/) | QuakeWorld 4on4 TDM league |
@@ -39,7 +39,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 | 2012-2013 | [Salvation Draft League](https://archive.quake.world/salvation/) | QuakeWorld 4on4 draft league |
 | 1999-2001 | [SummerCup](https://archive.quake.world/summercup/) | Finnish QuakeWorld 4on4 TDM tournaments |
 | 2007 | [Summerjam 2007](https://archive.quake.world/summerjam/) | QuakeWorld 1on1 tournament |
-| 1997-1998 | [Swedish Quake League](https://archive.quake.world/swedish-quake-league/) | QuakeWorld 4on4 TDM league |
+| 1997-1998 | [Swedish Quake League (SQL)](https://archive.quake.world/swedish-quake-league/) | QuakeWorld 4on4 TDM league |
 | 2025-2026 | [The Big 4](https://archive.quake.world/thebig4/) | QuakeWorld 4on4 TDM league |
 | 2004 | [trickery.net Team Deathmatch League (TTDML)](https://archive.quake.world/trickery-tdml/) | QuakeWorld 4on4 TDM league |
 | 1999 | [True Gamers Invitational (TGI)](https://archive.quake.world/true-gamers-invitational/) | 1on1 LAN tournament in Sweden |
@@ -48,7 +48,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 
 ## Misc
 * [Besmella-Quake](https://archive.quake.world/besmella-quake/) - Australian QuakeWorld community site (2000-2007)
-* [Challenge-TV](https://archive.quake.world/challenge-tv/) - Quake demo archive
+* [Challenge-TV (CHTV)](https://archive.quake.world/challenge-tv/) - Quake demo archive
 * [Fragtown](https://archive.quake.world/fragtown/) - Legendary FFA maps series
 * [Lame-Ever](https://archive.quake.world/lame-ever/) - Quake Comic
 * [qwdrama](https://archive.quake.world/qwdrama/) - QuakeWorld news, interviews, events, tutorials and more (2006-2009)
@@ -165,7 +165,7 @@ See also [National Teams](https://archive.quake.world/national-teams/) from 1997
 * [Not Available (N/A)](https://archive.quake.world/clans/not-available/) (1999)
 
 ### O
-* [Ol Team](https://archive.quake.world/clans/ol-team/) (1998-2004)
+* [Ol Team (OL)](https://archive.quake.world/clans/ol-team/) (1998-2004)
 * [OL'ej to (OL)](https://archive.quake.world/clans/olej-to/) (1998-2000)
 * [Orkney Clan (OC)](https://archive.quake.world/clans/orkney-clan/) (2001-2002)
 * [Outta Town All Stars (OTAS)](https://archive.quake.world/clans/outta-town-all-stars/) (2001-2005)
